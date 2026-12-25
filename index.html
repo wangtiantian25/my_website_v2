@@ -1,0 +1,232 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>林知远 · 个人简历</title>
+<style>
+*{box-sizing:border-box}
+:root{--green:#235d50;--ink:#182f2c;--line:#dce4de}
+body{margin:0;background:#eef1ed;color:var(--ink);font:15px/1.8 "PingFang SC","Microsoft YaHei",sans-serif}
+nav,main{width:min(1080px,94%);margin:auto}
+nav,.brand,button,.contact,.contact span,h2,.row,.tags{display:flex;align-items:center}
+nav{height:88px;gap:12px}
+.brand{margin-right:auto;gap:10px;font-weight:700;font-size:18px;letter-spacing:2px}
+.brand svg{width:36px;height:36px;color:var(--green)}
+.brand small,h2 small,time{font-family:Consolas,monospace;font-weight:400}
+.brand small{color:#788982;font-size:13px;border-left:1px solid #bfcac3;padding-left:13px;margin-left:3px;line-height:1}
+button{cursor:pointer;gap:8px;background:#fff;border:1px solid #cdd7d1;color:var(--green);font:inherit;font-size:14px;font-weight:600;border-radius:8px;padding:8px 17px}
+button:last-child{background:var(--green);color:white;border-color:var(--green)}
+button:hover{filter:brightness(.92)}
+svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+main{background:white;box-shadow:0 9px 38px #253f3110;border-radius:14px;overflow:hidden;margin-bottom:48px}
+header{isolation:isolate;position:relative;background:#f9f9f2;padding:48px 5.4% 40px}
+canvas{position:absolute;inset:0 0 0 auto;width:69%;height:100%;z-index:-1}
+h1{margin:0;font-size:52px;line-height:1.25;letter-spacing:5px;font-family:"Songti SC",SimSun,serif}
+h1 span{display:inline-block;font:normal 23px Georgia,serif;letter-spacing:1px;color:#557269;margin-left:18px}
+.role{font-weight:600;font-size:20px;color:var(--green);letter-spacing:2px;margin:10px 0 24px}
+.contact{flex-wrap:wrap;gap:8px 24px;color:#314c45;font-size:14px}
+.contact span{gap:7px}
+.contact i,.contact strong{font-style:normal;font-weight:400}.contact svg{color:var(--green);width:16px}
+.content{padding:36px 5.4% 50px}
+h2{font-size:21px;letter-spacing:1px;gap:11px;margin:0 0 17px;line-height:1.5}
+h2 svg{color:var(--green);width:23px;height:23px}
+h2 small{font-size:12px;letter-spacing:1.3px;color:#748981}
+p,ul{color:#465853;margin:0}
+.intro{border-bottom:1px solid var(--line);padding-bottom:27px;margin-bottom:30px}
+.columns{display:grid;grid-template-columns:2.1fr 1fr}
+aside{border-left:1px solid var(--line);padding-left:35px}
+.left{padding-right:39px}
+section+section{margin-top:34px}
+.row{justify-content:space-between;gap:4px 10px;flex-wrap:wrap}
+h3{font-size:17px;margin:0;line-height:1.6}
+time{font-size:13px;color:#61766f}
+.job{color:var(--green);font-weight:600;margin:4px 0 8px;font-size:14px}
+ul{padding-left:19px}
+li{padding-left:2px;margin-top:5px}
+li::marker{color:#518675}
+article+article{margin-top:24px}
+article{position:relative;padding-left:23px}
+article:before{content:"";position:absolute;left:0;top:9px;width:9px;height:9px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px #eaf2ee}
+article:not(:last-child):after{content:"";position:absolute;left:4px;top:24px;bottom:-27px;width:1px;background:#ccdbd5}
+aside h3{font-size:15px;margin-bottom:9px}
+.tags{gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.tags span{color:#295e51;background:#edf4f0;border-radius:5px;padding:3px 11px;font-size:14px}
+aside section+section{border-top:1px solid var(--line);padding-top:24px;margin-top:26px}
+[contenteditable]{outline:1px dashed #6e9b8d;outline-offset:2px;cursor:text;background:#ffffffc9}
+[contenteditable]:focus{outline:2px solid var(--green)}
+[data-edit]{overflow-wrap:anywhere;min-width:1em;min-height:1em}
+#notice{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);padding:9px 18px;border-radius:8px;color:white;background:#193e35;width:max-content;max-width:90%;z-index:3}
+#notice:empty{display:none}
+@media screen and (max-width:850px){
+.columns{display:block}.left{padding:0}aside{border:0;padding:0;margin-top:32px}
+canvas{width:64%;opacity:.68}.contact{max-width:330px}
+}
+@media screen and (max-width:600px){
+nav{height:70px;gap:6px}.brand{font-size:15px;gap:4px}.brand svg{width:27px}.brand small{display:none}
+button{font-size:12px;padding:7px 9px;gap:4px}button svg{width:15px}
+header{padding:28px 6% 86px}canvas{height:145px;width:100%;top:auto;opacity:1}
+h1{font-size:37px}h1 span{margin-left:8px;font-size:17px}.role{font-size:17px;margin:7px 0 14px}
+.contact{font-size:13px;gap:4px 14px;max-width:250px}.content{padding:26px 6%}
+h2{font-size:19px}h2 small{font-size:11px}h3{font-size:16px}.row{align-items:flex-start;flex-direction:column}
+}
+@page{size:A4;margin:11mm}
+@media print{
+*{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+nav,#notice{display:none}body{background:white;font-size:10pt;line-height:1.65}
+main{width:100%;box-shadow:none;border-radius:0;overflow:visible;margin:0}
+header{padding:25px 22px}.content{padding:22px 0}.role{margin:4px 0 12px;font-size:16px}
+h1{font-size:38px}.contact{font-size:12px;gap:14px}
+h2{font-size:17px;margin-bottom:11px}h2 small{font-size:10px}h3{font-size:14px}
+.intro{padding-bottom:16px;margin-bottom:18px}.left{padding-right:20px}aside{padding-left:20px}
+.tags{gap:6px;margin-bottom:10px}.tags span{font-size:12px;padding:2px 7px}
+article,aside section{break-inside:avoid}section+section{margin-top:20px}
+[contenteditable]{outline:none;background:transparent}
+}
+</style>
+</head>
+<body>
+<nav>
+<div class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><path fill="currentColor" stroke="none" d="M1 32 16 6l6 11-4 7-2-4-7 12zm13 0L27 10l12 22h-8l-4-9-5 9z"/></svg>个人简历<small>RESUME</small></div>
+<button id="edit"><svg viewBox="0 0 24 24"><path d="M13 5H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8M17 3a2.8 2.8 0 0 1 4 4L11 17l-5 1 1-5z"/></svg><span>编辑简历</span></button>
+<button onclick="window.print()"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>导出 PDF</button>
+</nav>
+<main>
+<header>
+<canvas width="1600" height="530" aria-hidden="true"></canvas>
+<h1><b data-edit>林知远</b><span data-edit>Lin Zhiyuan</span></h1>
+<div class="role" data-edit>前端开发工程师</div>
+<div class="contact">
+<span><svg viewBox="0 0 24 24"><path d="M21 10q0 5-9 12Q3 15 3 10a9 9 0 1 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg><strong data-edit>浙江 · 杭州</strong></span>
+<span><svg viewBox="0 0 24 24"><path d="M4 3h4l2 5-3 2q2 5 7 7l2-3 5 2v4q-1 3-7 1Q3 17 2 6q0-3 2-3Z"/></svg><i data-edit>138 0000 0000</i></span>
+<span><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/></svg><i data-edit>zhiyuan@example.com</i></span>
+</div>
+</header>
+<div class="content">
+<section class="intro">
+<h2><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2a8 6 0 0 1 16 0v2"/></svg>个人简介<small>PROFILE</small></h2>
+<p data-edit>拥有 4 年前端开发经验，主要负责企业管理系统和数据可视化产品。熟悉 Vue、React 和 TypeScript，擅长将复杂的业务流程拆解为易用的交互界面。喜欢和设计师一起打磨细节，也乐于通过组件复用提升团队的开发效率。</p>
+</section>
+<div class="columns">
+<div class="left">
+<section>
+<h2><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M8 7V4h8v3M2 12q10 5 20 0M12 13v3"/></svg>工作经历<small>EXPERIENCE</small></h2>
+<article>
+<div class="row"><h3 data-edit>杭州云栖数字科技有限公司</h3><time data-edit>2024.03 — 至今</time></div>
+<div class="job" data-edit>前端开发工程师 · 产品研发部</div>
+<ul><li data-edit>负责零售数据分析平台的前端开发，使用 Vue 3 和 ECharts 实现多门店销售对比、库存预警和自定义报表。</li>
+<li data-edit>通过路由懒加载和图表按需引入，将首页加载时间从 3.2 秒缩短至 1.6 秒。</li></ul>
+</article>
+<article>
+<div class="row"><h3 data-edit>杭州青禾网络有限公司</h3><time data-edit>2022.07 — 2024.02</time></div>
+<div class="job" data-edit>前端开发工程师 · 技术部</div>
+<ul><li data-edit>参与电商管理后台的开发与维护，独立完成商品管理、订单查询和售后审核模块。</li>
+<li data-edit>整理高频业务需求，封装了 15 个通用表单和表格组件，供团队在 3 个项目中复用。</li></ul>
+</article>
+</section>
+<section>
+<h2><svg viewBox="0 0 24 24"><path d="M2 6q0-2 2-2h6l3 3h7q2 0 2 2v9q0 2-2 2H4q-2 0-2-2Z M2 10h20"/></svg>项目经历<small>PROJECTS</small></h2>
+<article>
+<div class="row"><h3 data-edit>拾光 · 团队协作看板</h3><time data-edit>2025.04 — 2025.07</time></div>
+<div class="job" data-edit>React / TypeScript / Zustand</div>
+<p data-edit>为小型团队开发任务看板，支持拖拽排序、成员筛选和截止日期提醒。加入操作撤销功能，方便用户快速恢复误移动的任务。</p>
+</article>
+</section>
+</div>
+<aside>
+<section>
+<h2><svg viewBox="0 0 24 24"><path d="m7 6-6 6 6 6m10-12 6 6-6 6M14 3l-4 18"/></svg>专业技能<small>SKILLS</small></h2>
+<h3 data-edit>编程语言</h3>
+<div class="tags"><span data-edit>JavaScript</span><span data-edit>TypeScript</span><span data-edit>HTML5</span><span data-edit>CSS3</span></div>
+<h3 data-edit>框架与工具库</h3>
+<div class="tags"><span data-edit>Vue 3</span><span data-edit>React</span><span data-edit>Node.js</span><span data-edit>ECharts</span></div>
+<h3 data-edit>开发工具</h3>
+<div class="tags"><span data-edit>Git</span><span data-edit>Vite</span><span data-edit>Figma</span></div>
+</section>
+<section>
+<h2><svg viewBox="0 0 24 24"><path d="m1 9 11-6 11 6-11 6ZM5 12v6q7 5 14 0v-6M22 10v7"/></svg>教育背景<small>EDUCATION</small></h2>
+<h3 data-edit>浙江工业大学</h3>
+<p data-edit>计算机科学与技术 · 本科</p>
+<time data-edit>2018.09 — 2022.06</time>
+</section>
+<section>
+<h2><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="7"/><path d="m7 14-2 8 7-4 7 4-2-8"/></svg>资格证书<small>CERTIFICATES</small></h2>
+<p data-edit>大学英语六级（CET-6）</p>
+<p data-edit>软件设计师（中级）</p>
+</section>
+</aside>
+</div>
+</div>
+</main>
+<div id="notice" role="status"></div>
+<script>
+// 编辑内容保存在当前浏览器，刷新页面时恢复。
+const fields = [...document.querySelectorAll('[data-edit]')];
+const edit = document.querySelector('#edit'), notice = document.querySelector('#notice');
+const key = 'resume-v1-' + location.pathname;
+let editing = false, timer;
+function title(){document.title = fields[0].innerText + ' · 个人简历'}
+try {
+  const saved = JSON.parse(localStorage.getItem(key));
+  if(saved) fields.forEach((field,i)=>field.innerText = saved[i] ?? field.innerText);
+  title();
+} catch {}
+edit.onclick = () => {
+  clearTimeout(timer);
+  if(editing){
+    try {
+      localStorage.setItem(key,JSON.stringify(fields.map(field=>field.innerText)));
+      notice.textContent='已保存到当前浏览器';
+    } catch {
+      notice.textContent='浏览器无法保存，请先导出 PDF 以保留修改';
+      return;
+    }
+    timer=setTimeout(()=>notice.textContent='',2600);
+    title();
+  } else notice.textContent='点击虚线框内的文字即可修改，完成后请点击“保存简历”';
+  editing = !editing;
+  fields.forEach(field=>editing ? field.setAttribute('contenteditable','plaintext-only') : field.removeAttribute('contenteditable'));
+  edit.querySelector('span').textContent=editing?'保存简历':'编辑简历';
+};
+// 用多层山脊和松林绘制页眉，无需加载外部图片。
+const ctx=document.querySelector('canvas').getContext('2d');
+let seed=1234;
+function random(){seed=seed*16807%2147483647;return seed/2147483647}
+ctx.fillStyle='#df8860';
+ctx.beginPath();ctx.arc(1170,137,59,0,7);ctx.fill();
+function pine(x,y,h){
+  ctx.fillRect(x,y-h,1.4,h);
+  for(let n=0;n<14;n++){
+    const a=y-h+n*h*.057,w=h*(.02+.012*n)*(.65+random()*.6);
+    ctx.beginPath();ctx.moveTo(x,a);ctx.lineTo(x-w,a+h*.21);
+    ctx.lineTo(x,a+h*.16);ctx.lineTo(x+w,a+h*.2);ctx.fill();
+  }
+}
+function ridge(points,color,trees){
+  ctx.fillStyle=color;
+  let noise=0;
+  for(let x=0;x<1600;x++){
+    const t=x/1600*(points.length-1),i=Math.floor(t);
+    noise=noise*.95+random()*5-2.5;
+    const y=points[i]+(points[i+1]-points[i])*(t-i)+noise+6*Math.sin(x/17)+10*Math.sin(x/41);
+    ctx.fillRect(x,y,1,530-y);
+    if(trees && random()<.21)pine(x,y+4,trees*(.14+random()**3));
+  }
+}
+ridge([480,410,365,360,290,248,192,255,234,169,205,145,199,140,105],'#d9e2d9',0);
+ridge([510,500,440,391,327,278,310,239,270,294,252,225,187,230,170],'#afc7be',0);
+ridge([540,510,480,464,399,337,291,348,373,321,290,298,251,204,186],'#80a69b',14);
+ridge([580,550,540,490,453,411,391,427,390,367,330,300,269],'#507f74',38);
+ridge([590,590,570,555,540,510,478,423,405,368,321],'#24574e',90);
+for(let i=0;i<18;i++)pine(1390+random()*210,410,70+random()*145);
+ctx.strokeStyle='#425f56';ctx.lineWidth=3;
+for(const [x,y,w] of [[888,128,20],[957,93,15],[985,139,11],[836,96,10]]){
+ ctx.beginPath();ctx.moveTo(x-w,y-6);ctx.quadraticCurveTo(x-4,y-5,x,y+4);ctx.quadraticCurveTo(x+4,y-6,x+w,y-10);ctx.stroke();
+}
+const fade=ctx.createLinearGradient(0,0,1210,0);
+fade.addColorStop(0,'#f9f9f2');fade.addColorStop(.36,'#f9f9f2');fade.addColorStop(.65,'#f9f9f2ba');fade.addColorStop(1,'#f9f9f200');
+ctx.fillStyle=fade;ctx.fillRect(0,0,1600,530);
+</script>
+</body>
+</html>
+
